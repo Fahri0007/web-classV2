@@ -430,33 +430,33 @@ section:not(#gallery).hide {
 .corner:nth-child(1){
     top: 0;
     left: 0;
-    border-top: 4px solid #7b5cff;
-    border-left: 4px solid #7b5cff;
-    border-radius: 14px 0 0 0;
+    border-top: 4px solid #B0C4DE;
+    border-left: 4px solid #B0C4DE;
+    border-radius: 8px 0 0 0;
 }
 
 .corner:nth-child(2){
     top: 0;
     right: 0;
-    border-top: 4px solid #7b5cff;
-    border-right: 4px solid #7b5cff;
-    border-radius: 0 14px 0 0;
+    border-top: 4px solid #B0C4DE;
+    border-right: 4px solid #B0C4DE;
+    border-radius: 0 8px 0 0;
 }
 
 .corner:nth-child(3){
     bottom: 0;
     left: 0;
-    border-bottom: 4px solid #7b5cff;
-    border-left: 4px solid #7b5cff;
-    border-radius: 0 0 0 14px;
+    border-bottom: 4px solid #B0C4DE;
+    border-left: 4px solid #B0C4DE;
+    border-radius: 0 0 0 8px;
 }
 
 .corner:nth-child(4){
     bottom: 0;
     right: 0;
-    border-bottom: 4px solid #7b5cff;
-    border-right: 4px solid #7b5cff;
-    border-radius: 0 0 14px 0;
+    border-bottom: 4px solid #B0C4DE;
+    border-right: 4px solid #B0C4DE;
+    border-radius: 0 0 8px 0;
 }
 
 /* ================= TYPING ================= */
@@ -2137,10 +2137,11 @@ hr {
         line-height:1.5;
     }
 
-    .scan-box{
-        width:90px;
-        height:55px;
-    }
+.scan-box{
+    width:78px;
+    height:52px;
+    transform: translateY(6px);
+}
 
     .corner{
         width:18px;

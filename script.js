@@ -192,16 +192,16 @@ smoothTyping();
         const rect = activeText.getBoundingClientRect();
 
         scanBox.style.width =
-        rect.width + 70 + "px";
+        rect.width + 28 + "px";
 
         scanBox.style.height =
-        rect.height + 45 + "px";
+        rect.height + 28 + "px";
 
         scanBox.style.left =
-        rect.left + window.scrollX - 35 + "px";
+        rect.left + window.scrollX - 14 + "px";
 
         scanBox.style.top =
-        rect.top + window.scrollY - 22 + "px";
+        rect.top + window.scrollY - 14 + "px";
 
         activeIndex++;
 

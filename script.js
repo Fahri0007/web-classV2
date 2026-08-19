@@ -410,63 +410,69 @@ animateElements.forEach(el => elementObserver.observe(el));
     const dayNames = ['Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat'];
 
     const schedules = {
-        0: [ // Senin
-            { subject: 'Konsentrasi Keahlian',  time: '1' },
-            { subject: 'Konsentrasi Keahlian',  time: '2' },
-            { subject: 'Konsentrasi Keahlian',  time: '3' },
-            { subject: 'PJOK',                  time: '4' },
-            { subject: 'PJOK',                  time: '5' },
-            { subject: 'Bahasa Inggris',        time: '6' },
-            { subject: 'Bahasa Inggris',        time: '7' },
-            { subject: 'Bahasa Inggris',        time: '8' },
-            { subject: 'Bahasa Inggris',        time: '9' },
-        ],
-        1: [ // Selasa
-            { subject: 'Konsentrasi Keahlian', time: '1' },
-            { subject: 'Konsentrasi Keahlian', time: '2' },
-            { subject: 'Konsentrasi Keahlian', time: '3' },
-            { subject: 'Konsentrasi Keahlian', time: '4' },
-            { subject: 'Konsentrasi Keahlian', time: '5' },
-            { subject: 'Bahasa Indonesia',     time: '6' },
-            { subject: 'Bahasa Indonesia',     time: '7' },
-            { subject: 'Bahasa Indonesia',     time: '8' },
-            { subject: 'Mapel Pilihan',        time: '9' },
-            { subject: 'Mapel Pilihan',        time: '10' },
-        ],
-        2: [ // Rabu
-            { subject: 'Konsentrasi Keahlian', time: '1' },
-            { subject: 'Konsentrasi Keahlian', time: '2' },
-            { subject: 'Konsentrasi Keahlian', time: '3' },
-            { subject: 'Konsentrasi Keahlian', time: '4' },
-            { subject: 'PKN',                  time: '5' },
-            { subject: 'PKN',                  time: '6' },
-            { subject: 'Sejarah',              time: '7' },
-            { subject: 'Sejarah',              time: '8' },
-            { subject: 'Mapel Pilihan',        time: '9' },
-            { subject: 'Mapel Pilihan',        time: '10' },
-        ],
-        3: [ // Kamis
-            { subject: 'Konsentrasi Keahlian', time: '1' },
-            { subject: 'Konsentrasi Keahlian', time: '2' },
-            { subject: 'Konsentrasi Keahlian', time: '3' },
-            { subject: 'Konsentrasi Keahlian', time: '4' },
-            { subject: 'Konsentrasi Keahlian', time: '5' },
-            { subject: 'Kewirausahaan',        time: '6' },
-            { subject: 'Kewirausahaan',        time: '7' },
-            { subject: 'Kewirausahaan',        time: '8' },
-            { subject: 'Kewirausahaan',        time: '9' },
-            { subject: 'Kewirausahaan',        time: '10' },
-        ],
-        4: [ // Jumat
-            { subject: 'Matematika', time: '1' },
-            { subject: 'Matematika', time: '2' },
-            { subject: 'Matematika', time: '3' },
-            { subject: 'PAI/PAK',    time: '4' },
-            { subject: 'PAI/PAK',    time: '5' },
-            { subject: 'PAI/PAK',    time: '6' },
-        ],
-        
-    };
+
+            0: [ // Senin
+                { subject: 'Konsentrasi Keahlian', time: '1' },
+                { subject: 'Konsentrasi Keahlian', time: '2' },
+                { subject: 'Konsentrasi Keahlian', time: '3' },
+                { subject: 'Bahasa Indonesia', time: '4' },
+                { subject: 'Bahasa Indonesia', time: '5' },
+                { subject: 'Bahasa Indonesia', time: '6' },
+                { subject: 'Konsentrasi Keahlian', time: '7' },
+                { subject: 'Konsentrasi Keahlian', time: '8' },
+                { subject: 'PKK', time: '9' },
+                { subject: 'PKK', time: '10' }
+            ],
+
+            1: [ // Selasa
+                { subject: 'Mapel Pilihan', time: '1' },
+                { subject: 'Mapel Pilihan', time: '2' },
+                { subject: 'Mapel Pilihan', time: '3' },
+                { subject: 'Mapel Pilihan', time: '4' },
+                { subject: 'Konsentrasi Keahlian', time: '5' },
+                { subject: 'Konsentrasi Keahlian', time: '6' },
+                { subject: 'Bahasa Inggris', time: '7' },
+                { subject: 'Bahasa Inggris', time: '8' },
+                { subject: 'Bahasa Inggris', time: '9' },
+                { subject: 'Bahasa Inggris', time: '10' }
+            ],
+
+            2: [ // Rabu
+                { subject: 'Matematika', time: '1' },
+                { subject: 'Matematika', time: '2' },
+                { subject: 'Matematika', time: '3' },
+                { subject: 'PKK', time: '4' },
+                { subject: 'PKK', time: '5' },
+                { subject: 'PKK', time: '6' },
+                { subject: 'Konsentrasi Keahlian', time: '7' },
+                { subject: 'Konsentrasi Keahlian', time: '8' },
+                { subject: 'Konsentrasi Keahlian', time: '9' },
+                { subject: 'Konsentrasi Keahlian', time: '10' }
+            ],
+
+            3: [ // Kamis
+                { subject: 'Pend. Pancasila', time: '1' },
+                { subject: 'Pend. Pancasila', time: '2' },
+                { subject: 'Konsentrasi Keahlian', time: '3' },
+                { subject: 'Konsentrasi Keahlian', time: '4' },
+                { subject: 'Konsentrasi Keahlian', time: '5' },
+                { subject: 'Konsentrasi Keahlian', time: '6' },
+                { subject: 'Konsentrasi Keahlian', time: '7' },
+                { subject: 'Konsentrasi Keahlian', time: '8' },
+                { subject: 'Konsentrasi Keahlian', time: '9' },
+                { subject: 'Konsentrasi Keahlian', time: '10' }
+            ],
+
+            4: [ // Jumat
+                { subject: 'PAI / PAK', time: '1' },
+                { subject: 'PAI / PAK', time: '2' },
+                { subject: 'PAI / PAK', time: '3' },
+                { subject: 'Konsentrasi Keahlian', time: '4' },
+                { subject: 'Konsentrasi Keahlian', time: '5' },
+                { subject: 'Konsentrasi Keahlian', time: '6' }
+            ]
+
+        };
 
     const piketData = {
         0: [ // Senin
@@ -861,28 +867,28 @@ const studentInstagram =
 document.querySelector('.student-instagram');
 
 const studentImages = {
-    '1': 'image/XII RPL/RPL 1-Aan Prayogi.webp',
-    '2': 'image/XII RPL/RPL 1-Adinda Dwi Utami.webp',
-    '3': 'image/XII RPL/RPL 1-Aurelia Salsabila Ayunda.webp',
-    '4': 'image/XII RPL/RPL 1-Dinda Sari.webp',
-    '5': 'image/XII RPL/RPL 1-Fatricia Silvi M.r.webp',
-    '6': 'image/XII RPL/RPL 1-Gladis Salsabila.webp',
-    '7': 'image/XII RPL/RPL 1-Khairul Rifai.webp',
-    '8': 'image/XII RPL/RPL 1-Kirani.webp',
-    '9': 'image/mygueh.png',
-    '10': 'image/XII RPL/RPL 1-Reva Aulia.webp',
-    '11': 'image/XII RPL/RPL 1-Reza Alfiansah.webp',
-    '12': 'image/XII RPL/RPL 1-Sabna Washifa Balqis.webp',
-    '13': 'image/XII RPL/RPL 1-Saskia Tri Aidina Putri.webp',
-    '14': 'image/XII RPL/RPL 1-Sely Syahfitri.webp',
-    '15': 'image/XII RPL/RPL 1-Sena Maneya Br Ginting.webp',
-    '16': 'image/XII RPL/RPL 1-Syahfika.webp',
-    '17': 'image/XII RPL/RPL 1-Velysha Cindy.webp',
-    '18': 'image/XII RPL/RPL 1-Yogi Pratama.webp',
-    '19': 'image/XII RPL/RPL 1-Yuli Monica.webp',
-    '20': 'image/XII RPL/RPL 1-Zahwa Pinky Qumaira.webp',
-    '21': 'image/XII RPL/RPL 1-Zilan Zaililah Zahra.webp',
-    '22': 'image/XII RPL/RPL 1-Zulkarnaen Ibnu Sina Panjaitan.webp',
+    '1': 'image/XII RPL/Aan.jpeg',
+    '2': 'image/XII RPL/Adinda.jpeg',
+    '3': 'image/XII RPL/Aurel.jpeg',
+    '4': 'image/XII RPL/Dinsa.jpeg',
+    '5': 'image/XII RPL/Cia.jpeg',
+    '6': 'image/XII RPL/Salsa.jpeg',
+    '7': 'image/XII RPL/Pai.jpeg',
+    '8': 'image/XII RPL/Rani.jpeg',
+    '9': 'image/XII RPL/mygueh.jpeg',
+    '10': 'image/XII RPL/Reva.jpeg',
+    '11': 'image/XII RPL/Reza.jpeg',
+    '12': 'image/XII RPL/Sabna.jpeg',
+    '13': 'image/XII RPL/Saskia.jpeg',
+    '14': 'image/XII RPL/Selly.jpeg',
+    '15': 'image/XII RPL/Sena.jpeg',
+    '16': 'image/XII RPL/Pika.jpeg',
+    '17': 'image/XII RPL/Pelis.jpeg',
+    '18': 'image/XII RPL/Yogi.jpeg',
+    '19': 'image/XII RPL/Yuli.jpeg',
+    '20': 'image/XII RPL/zah.jpeg',
+    '21': 'image/XII RPL/Zilan.jpeg',
+    '22': 'image/XII RPL/Ibnu.jpeg',
 };
 
 /* TAMBAHAN INSTAGRAM */
@@ -895,7 +901,7 @@ const studentInstagrams = {
     '6': 'https://instagram.com/xsyalxa',
     '7': 'https://instagram.com/rifai_______________17',
     '8': 'https://instagram.com/kkrnni_',
-    '9': 'https://instagram.com/d0doyy_',
+    '9': 'https://instagram.com/d0dooy',
     '10': 'https://instagram.com/reevaaulliia_',
     '11': 'https://instagram.com/r3ik4_',
     '12': 'https://instagram.com/snhfl_',
